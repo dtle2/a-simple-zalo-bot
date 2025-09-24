@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Nếu URL không trỏ đến một file có thật
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# Và cũng không trỏ đến một thư mục có thật
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Thì chuyển hướng tất cả yêu cầu đến file index.php
+RewriteRule . index.php [L]
