@@ -1,9 +1,3 @@
-Chắc chắn rồi. Việc đặt ra các quy tắc và hướng dẫn (guidelines) là rất quan trọng để dự án của bạn phát triển một cách nhất quán và dễ bảo trì.
-
-Dưới đây là bộ hướng dẫn chi tiết cho việc thêm hàm Zalo mới và viết các handlers mới, dựa trên cấu trúc code đã được tối ưu.
-
------
-
 ## Hướng dẫn mở rộng Zalo Bot
 
 ### 1\. Khi viết các hàm Zalo API mới (trong `ZaloService.php`)
